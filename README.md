@@ -25,6 +25,12 @@ One example: it measured built area at Egypt's new capital growing from 77 to 3,
 
 `Python` `FastAPI` `xarray` `GeoPandas` `STAC` `Planetary Computer`
 
+### [Cartography Studio](https://github.com/sguru248/Cartography_Studio)
+
+Try Esri map styles on your own data, right in the browser. Open a shapefile, GeoJSON, KML, CSV or ArcGIS layer, pick a style, adjust it, and export it as an image, a web page or ArcGIS Pro files. It also makes city street posters, ridgeline maps, river maps and 3D population maps. Inspired by the work of John Nelson at Esri.
+
+`TypeScript` `React` `ArcGIS Maps SDK for JavaScript` `three.js` `Vite`
+
 ### [ArcGIS Enterprise Portal Agent](https://github.com/sguru248/ArcGIS-Enterprise-Portal-Agentic-App-)
 
 Sign in to ArcGIS Online or Enterprise and run your portal by chat. The agent has 33 GIS tools to search content, query features, run spatial analysis and control layers on a live map.
