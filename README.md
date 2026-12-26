@@ -9,7 +9,11 @@
   <a href="https://verify.skilljar.com/c/4ezqovgkfmue"><img src="https://img.shields.io/badge/FME_Flow-Certified_Professional-a65a26?style=flat-square" alt="FME Flow Certified Professional"></a>
 </p>
 
-I build web maps, spatial data pipelines and AI assistants that work with real GIS data. I trained as a geologist (M.Sc., University of Madras) and ran groundwater surveys in the field before moving into GIS, so I care about what the data says on the ground as well as how it looks on screen.
+I am a GIS professional specializing in Esri technologies and spatial data solutions. I work across ArcGIS Pro, ArcGIS Online, ArcGIS Enterprise, and the ArcGIS APIs for JavaScript and Python. I am also certified in FME Form and FME Flow, and I design data integration and automation workflows with them.
+
+Beyond traditional GIS, I write custom Python solutions that streamline geospatial work and improve data analysis. I also build intelligent applications with LangChain, LangGraph, AutoGen and Google ADK, using React for the front end and AWS for the cloud side.
+
+My aim is to combine GIS, AI and automation into solutions that help organizations make better decisions.
 
 ## Featured work
 
