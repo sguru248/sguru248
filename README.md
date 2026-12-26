@@ -1,4 +1,7 @@
-<img src="assets/header-light.svg" alt="Siva Guru, Enterprise GIS Consultant: ArcGIS, FME, Python and geospatial AI" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Siva Guru, Enterprise GIS Consultant: ArcGIS, FME, Python and geospatial AI" width="100%">
+</picture>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/siva-guru-4b5a0515a"><img src="https://img.shields.io/badge/LinkedIn-Siva_Guru-17352b?style=flat-square" alt="LinkedIn"></a>
