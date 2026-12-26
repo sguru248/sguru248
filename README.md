@@ -4,6 +4,7 @@
 </picture>
 
 <p align="center">
+  <a href="https://sivaguru-portfolio.netlify.app"><img src="https://img.shields.io/badge/Portfolio-Visit_site-17352b?style=flat-square" alt="Portfolio website"></a>
   <a href="https://www.linkedin.com/in/siva-guru-4b5a0515a"><img src="https://img.shields.io/badge/LinkedIn-Siva_Guru-17352b?style=flat-square" alt="LinkedIn"></a>
   <a href="https://verify.skilljar.com/c/bvvd4n9agqza"><img src="https://img.shields.io/badge/FME_Form-Certified_Professional-a65a26?style=flat-square" alt="FME Form Certified Professional"></a>
   <a href="https://verify.skilljar.com/c/4ezqovgkfmue"><img src="https://img.shields.io/badge/FME_Flow-Certified_Professional-a65a26?style=flat-square" alt="FME Flow Certified Professional"></a>
@@ -60,4 +61,4 @@ Sign in to ArcGIS Online or Enterprise and run your portal by chat. The agent ha
 
 ## Get in touch
 
-Working on a GIS migration, a web map or an AI assistant for spatial data? [Message me on LinkedIn](https://www.linkedin.com/in/siva-guru-4b5a0515a).
+Working on a GIS migration, a web map or an AI assistant for spatial data? [Message me on LinkedIn](https://www.linkedin.com/in/siva-guru-4b5a0515a) or visit [my portfolio](https://sivaguru-portfolio.netlify.app).
